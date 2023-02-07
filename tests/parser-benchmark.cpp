@@ -24,6 +24,7 @@ int main() {
       "a=rtpmap:0  PCMU/8000";
   std::string data = raw_head + raw_body;
   std::time_t start = std::time(nullptr);
+  std::cout << "RUNNING BENCHMARK" << std::endl;
   for (int i = 0; i < TIMES; i++) {
     SIPParser(data).REQUEST();
   }
